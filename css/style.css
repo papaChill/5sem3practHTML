@@ -1,0 +1,27 @@
+th {
+    background: gray;
+    border: thin solid rgb(105, 105, 105);
+}
+td {
+    background: lightgray;
+    border: thin solid gray;
+}
+table{
+    border-collapse: collapse;
+}
+form{
+    margin:15px;
+}
+
+svg {
+    width: 800px;
+    height: 400px;
+}
+svg text {
+    font: 8px Verdana;
+}
+svg path, line {
+    fill: none;
+    stroke: #333333;
+    width: 1px;
+}
